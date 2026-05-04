@@ -1,0 +1,49 @@
+# Task 1 Variable Declaration and Data Types
+
+int = 5
+float = 10.9
+string = "I love manga"
+bool = True
+
+print(int)
+print(float)
+print(string)
+print(bool)
+
+# Task 2 String Manipulaton
+
+z = "I can't wait to be a Data Analyst"
+print(z)
+
+# Task 3 Basic Operations
+
+# Arithmetic Operations
+x = 10
+y = 5
+print(x + 5, x - 5, x * 5, x / 5, x % 5, x ** 5)
+
+# Comparison Operations
+print(x > y, x < y, x == y, x != y, x >= y, x <= y)
+
+# Logical Operations
+print(x > 5 and y < 10, x > 15 or y < 10, not (x > 5))
+
+# Task 4 Data Collections
+
+list = ["eggs", "milk", "bread"]
+print(list)
+
+dict = {
+    "name": "Yassin",
+    "age": 22,
+    "ethnicity": "Haitian"
+}
+print(dict)
+
+tuple = ("fatou", "isatou", "amie")
+print(tuple)
+
+# Task 5 Expression Combination
+
+result = int ** float + len(string)
+print(result)
